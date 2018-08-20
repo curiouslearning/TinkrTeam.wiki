@@ -1,5 +1,3 @@
-# Curious Reader Content Creation Guide (CR:CCG)
-
 <img src="https://github.com/curiouslearning/Media/blob/master/Curious%20Reader/sam_waves.gif" height="160" width="300"/>
 
 ## Getting Started
