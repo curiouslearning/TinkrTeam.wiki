@@ -8,4 +8,4 @@ You can find out more about why we think this is important here: https://www.cur
 
 In this wiki, we will be going over all things Curious Reader-related-- from educational and authoring best practices for stories, to developer documentation, and community contribution guidelines.
 
-If you would like to get involved, don't hesitate to drop us a line-- info@curiouslearning.org.
+If you would like to get involved, don't hesitate to [drop us a line in our](https://groups.google.com/forum/#!forum/curious-reader-qa).
