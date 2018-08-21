@@ -1,10 +1,12 @@
+# The Curious Reader Content Creation Guide (CR:CCG)
+
 <img src="https://github.com/curiouslearning/Media/blob/master/Curious%20Reader/sam_waves.gif" height="160" width="300"/>
 
 ## Getting Started
 
 In creating your own Curious Reader book, it's dangerous to go alone, so we've put together a guide to walk you through the creation basics. Along the way, we'll be providing demo book content with which to play around to better understand the process.
 
-Please note that this guide is a work in progress and all feedback is very much welcome! Don't hesitate in reaching out to us in the [Curious Reader Google Group](https://groups.google.com/forum/#!forum/curious-reader-qa). 
+Please note that this guide is a work in progress and all feedback is very much welcome! Don't hesitate in reaching out to us at info@curiouslearning.org. 
 
 For helpful guidelines in authoring an effective script for your book, you can reference our handy Book Authoring Guide (TO DO).
 
@@ -234,9 +236,36 @@ If you are creating an entirely new story and would like to add assets, this sam
 
 Finally let's finish up with our final task of being able to add a new book to the Shelf. 
 
-The Shelf population is controlled by a JSON manifest file which is located in Resources -> Manifests -> manifest.json.
+First, we need to make a quick change to the code that prevents our server JSON file from overwriting your local changes by commenting out a section of code.
 
-Open that up and let's step through what it all means:
+Open up the ShelfManager.cs code located in the Assets -> Scripts folder.
+
+You will want to navigate to the function: `private void LoadShelfData()`
+
+Inside this function is a call to overwrite the local manifest. Find the following else statement below and comment it out as follows:
+
+```
+else
+ {
+     /* 
+     //use server manifest
+     Debug.Log("using server json");
+     dataAsJson = responseJson;
+
+     // overwrite local manifest with server manifest
+     string path = Application.dataPath + "/Resources/Manifests/manifest.json";
+     System.IO.File.WriteAllText(path, dataAsJson);
+
+     //Debug.Log("Write complete  " + dataAsJson);
+     */
+ }
+```
+
+TO DO: Make a development branch that has this done for the developers in the future.
+
+With that taken care of, the Shelf population is controlled by a local JSON manifest file which is located in Resources -> Manifests -> manifest.json.
+
+Let's open that up and let's step through what it all means:
 
 ```
 {
@@ -280,7 +309,7 @@ If all went well, you should be able to read your new story!
 
 If you run into any issues or see things you would like changed, in this documentation or the Player itself, don't hesitate to reach out in our Google Group. 
 
-Thank you again for giving the Curious Reader a try and we look forward to [hearing your feedback](https://groups.google.com/forum/#!forum/curious-reader-qa)!
+Thank you again for giving the Curious Reader a try and we look forward to hearing your feedback!
 
 
 ## Documentation TO DO
