@@ -6,7 +6,7 @@
 
 In creating your own Curious Reader book, it's dangerous to go alone, so we've put together a guide to walk you through the creation basics. Along the way, we'll be providing demo book content with which to play around to better understand the process.
 
-Please note that this guide is a work in progress and all feedback is very much welcome! Don't hesitate in reaching out to us at info@curiouslearning.org. 
+Please note that this guide is a work in progress and all feedback is very much welcome! Don't hesitate in reaching out to us in the [Google Group](https://groups.google.com/forum/#!forum/curious-reader-qa). 
 
 For helpful guidelines in authoring an effective script for your book, you can reference our handy Book Authoring Guide (TO DO).
 
@@ -307,7 +307,7 @@ If all went well, you should be able to read your new story!
 
 ## Getting Help/Giving Feedback
 
-If you run into any issues or see things you would like changed, in this documentation or the Player itself, don't hesitate to reach out in our Google Group. 
+If you run into any issues or see things you would like changed, in this documentation or the Player itself, [don't hesitate to reach out in our Google Group](https://groups.google.com/forum/#!forum/curious-reader-qa). 
 
 Thank you again for giving the Curious Reader a try and we look forward to hearing your feedback!
 
